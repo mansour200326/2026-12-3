@@ -1,0 +1,24 @@
+{
+  "slug": "real-estate-listing-website-luxterra",
+  "name": "Real Estate Listing Website - Luxterra",
+  "preview_url": "https://jiro.build/preview/template/real-estate-construction/real-estate-listing-website-luxterra",
+  "reference_image": "jiro-reference/template.png",
+  "reference_walk": "jiro-reference/template-walk.webp",
+  "reference_thumbnail": "jiro-reference/template-thumb.webp",
+  "candidates_viewed": [
+    "real-estate-listing-website-luxterra",
+    "london-luxury-estate-agency-website-ashcombe",
+    "architecture-studio-landing-page-perasi",
+    "luxury-real-estate-website-altura",
+    "luxury-residential-properties-website-estaymart",
+    "architect-portfolio-landing-page-areesh",
+    "boutique-brick-apartments-website-kilnworth",
+    "weeding-event-landing-page-markus",
+    "luxury-resort-and-vacation-rentals-landing-page-palmora",
+    "moving-and-relocation-expert-personal-website-moreno",
+    "roofing-and-home-renovation-landing-page-ziroroof"
+  ],
+  "supplementary": [],
+  "round": 2,
+  "replaces": "premium-residential-property-landing-page-estemate (round 1; same-city repeat with mihad-taj-interiors)"
+}
