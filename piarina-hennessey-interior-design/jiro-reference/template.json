@@ -1,0 +1,18 @@
+{
+  "slug": "interior-design-studio-website-oriel",
+  "name": "Interior Design Studio Website - Oriel",
+  "preview_url": "https://jiro.build/preview/template/real-estate-construction/interior-design-studio-website-oriel",
+  "page_url": "https://jiro.build/templates/real-estate-construction/interior-design-studio-website-oriel",
+  "reference_image": "jiro-reference/template.webp",
+  "reference_images_extra": ["jiro-reference/template-full.webp", "jiro-reference/template-mobile-full-1.webp", "jiro-reference/template-mobile-full-2.webp"],
+  "reference_note": "template.webp = Jiro thumbnail of the hero (after the loader). template-full.webp / template-mobile-full.jpg = full-page screenshots of the live preview; scroll-revealed sections appear blank there because they only reveal in view.",
+  "candidates_viewed": [
+    "interior-design-studio-website-oriel",
+    "architectural-photography-studio-website-velin",
+    "architecture-studio-landing-page-perasi",
+    "life-coach-landing-page-kane",
+    "real-estate-listing-website-luxterra",
+    "uiux-designer-portfolio-mathew"
+  ],
+  "supplementary": []
+}
