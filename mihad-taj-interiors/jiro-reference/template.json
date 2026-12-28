@@ -1,0 +1,20 @@
+{
+  "slug": "premium-residential-property-landing-page-estemate",
+  "name": "Premium Residential Property Landing Page - esTEMATE",
+  "preview_url": "https://jiro.build/preview/template/real-estate-construction/premium-residential-property-landing-page-estemate",
+  "reference_image": "jiro-reference/template.jpg",
+  "reference_images_extra": ["jiro-reference/template.webp", "jiro-reference/template-desktop-first.webp"],
+  "reference_note": "template.jpg = the live preview at 1440x900, one viewport per 900 px of scroll, stacked top to bottom (pinned GSAP sections do not render in a plain full-page screenshot).",
+  "candidates_viewed": [
+    "premium-residential-property-landing-page-estemate",
+    "london-luxury-estate-agency-website-ashcombe",
+    "wedding-film-studio-website-solenne",
+    "real-estate-listing-website-luxterra",
+    "luxury-residential-properties-website-estaymart",
+    "luxury-resort-and-vacation-rentals-landing-page-palmora",
+    "uiux-designer-portfolio-mathew",
+    "architecture-studio-landing-page-perasi"
+  ],
+  "excluded_same_city": ["interior-design-studio-website-oriel", "brand-marketing-designer-landing-page-miles", "writer-portfolio-landing-page-elias-ward"],
+  "supplementary": []
+}
