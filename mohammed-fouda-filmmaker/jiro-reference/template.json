@@ -1,0 +1,17 @@
+{
+  "slug": "videography-portfolio-landing-page-brooks",
+  "name": "Videography Portfolio Landing Page - Brooks",
+  "preview_url": "https://jiro.build/preview/template/portfolio/videography-portfolio-landing-page-brooks",
+  "reference_image": "jiro-reference/template.png",
+  "reference_full_page": ["jiro-reference/template-full-1.webp", "jiro-reference/template-full-2.webp"],
+  "reference_thumbnail": "jiro-reference/template-thumbnail.webp",
+  "candidates_viewed": [
+    "videography-portfolio-landing-page-brooks",
+    "motion-artist-portfolio-landing-page-matteo",
+    "video-photography-agency-landing-page",
+    "digital-agency-landing-page-peredi",
+    "wedding-film-studio-website-solenne",
+    "no-code-developer-portfolio-bolt"
+  ],
+  "supplementary": []
+}
