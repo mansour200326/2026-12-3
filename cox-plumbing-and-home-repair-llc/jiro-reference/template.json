@@ -1,0 +1,19 @@
+{
+  "slug": "plumber-agency-landing-page-poolish",
+  "name": "Plumber Agency Landing Page - Poolish",
+  "preview_url": "https://jiro.build/preview/template/local-services/plumber-agency-landing-page-poolish",
+  "reference_image": "jiro-reference/template.webp",
+  "thumbnail_image": "jiro-reference/candidates/plumber-agency-landing-page-poolish.webp",
+  "candidates_viewed": [
+    "plumber-agency-landing-page-poolish",
+    "roofing-and-home-renovation-landing-page-ziroroof",
+    "solo-plumber-service-dunny",
+    "hvac-and-ac-repair-landing-page-airfix",
+    "locksmith-local-services-website-wardlock",
+    "landscaping-services-landing-page-greenscape",
+    "driveway-paving-company-website-kerbwell",
+    "moving-and-relocation-expert-personal-website-moreno"
+  ],
+  "candidate_images": "jiro-reference/candidates/<slug>.webp",
+  "supplementary": []
+}
