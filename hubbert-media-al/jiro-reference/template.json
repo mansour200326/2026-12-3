@@ -1,0 +1,17 @@
+{
+  "slug": "video-photography-agency-landing-page",
+  "name": "Video & Photography Agency Landing Page",
+  "preview_url": "https://jiro.build/preview/template/portfolio/video-photography-agency-landing-page",
+  "reference_image": "jiro-reference/template.png",
+  "reference_images_extra": ["jiro-reference/template-full.webp", "jiro-reference/template-mobile.webp", "jiro-reference/template-thumbnail.webp"],
+  "candidates_viewed": [
+    "jiro-reference/candidates/video-photography-agency-landing-page.webp",
+    "jiro-reference/candidates/photography-portfolio-landing-page-capture.webp",
+    "jiro-reference/candidates/motion-artist-portfolio-landing-page-matteo.webp",
+    "jiro-reference/candidates/open-air-portrait-photography-studio-website-ostra.webp",
+    "jiro-reference/candidates/architectural-photography-studio-website-velin.webp",
+    "jiro-reference/candidates/digital-agency-landing-page-peredi.webp",
+    "jiro-reference/candidates/no-code-developer-portfolio-bolt.webp"
+  ],
+  "supplementary": []
+}
