@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" fill="none" stroke="#15203A" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Websmith line drawing: a generic Kansas ranch-house elevation with a section cut. Drawn for the concept, not a Knolla plan. -->
+  <g stroke-width="1.6" opacity=".9">
+    <path d="M40 400 H560"/>
+    <path d="M70 400 V230 L300 90 L530 230 V400"/>
+    <path d="M50 242 L300 80 L550 242"/>
+    <path d="M300 80 V60 M286 60 H314"/>
+    <rect x="110" y="270" width="90" height="70"/>
+    <path d="M155 270 V340 M110 305 H200"/>
+    <rect x="400" y="270" width="90" height="70"/>
+    <path d="M445 270 V340 M400 305 H490"/>
+    <rect x="262" y="290" width="76" height="110"/>
+    <circle cx="326" cy="348" r="3"/>
+    <path d="M250 400 V410 H350 V400"/>
+  </g>
+  <g stroke-width="1" opacity=".45">
+    <path d="M70 230 H530"/>
+    <path d="M95 230 V400 M125 230 V270 M245 230 V400 M355 230 V400 M475 230 V270 M505 230 V400"/>
+    <path d="M70 255 H530" stroke-dasharray="6 6"/>
+    <path d="M120 218 L300 108 L480 218" stroke-dasharray="4 6"/>
+    <path d="M40 430 H560 M40 424 V436 M560 424 V436"/>
+    <path d="M20 400 V230 M14 400 H26 M14 230 H26"/>
+  </g>
+  <g stroke-width="1.2" opacity=".6">
+    <path d="M300 90 L330 140 M300 90 L270 140"/>
+    <path d="M180 145 L200 158 L180 171"/>
+  </g>
+</svg>
