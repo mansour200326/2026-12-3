@@ -1,0 +1,17 @@
+{
+  "slug": "electrician-website-ampwell",
+  "name": "Electrician Website - Ampwell",
+  "preview_url": "https://jiro.build/preview/template/local-services/electrician-website-ampwell",
+  "reference_image": "jiro-reference/template.png",
+  "reference_image_extra": ["jiro-reference/template.webp", "jiro-reference/template-full.webp"],
+  "candidates_viewed": [
+    "electrician-website-ampwell",
+    "solo-plumber-service-dunny",
+    "plumber-agency-landing-page-poolish",
+    "hvac-and-ac-repair-landing-page-airfix",
+    "moving-and-relocation-expert-personal-website-moreno",
+    "roofing-and-home-renovation-landing-page-ziroroof",
+    "driveway-paving-company-website-kerbwell"
+  ],
+  "supplementary": []
+}
