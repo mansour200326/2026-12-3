@@ -1,0 +1,17 @@
+{
+  "slug": "open-air-portrait-photography-studio-website-ostra",
+  "name": "Open Air Portrait Photography Studio Website - Ostra",
+  "preview_url": "https://jiro.build/preview/template/portfolio/open-air-portrait-photography-studio-website-ostra",
+  "reference_image": "jiro-reference/template.png",
+  "reference_note": "template.png = 8 scroll-position frames of the live preview stacked (1440x900 each, scaled to 960 wide); full-page captures of Ostra come out blank because sections reveal on view.",
+  "candidates_viewed": [
+    "jiro-reference/candidates/open-air-portrait-photography-studio-website-ostra.webp",
+    "jiro-reference/candidates/photography-portfolio-landing-page-capture.webp",
+    "jiro-reference/candidates/motion-artist-portfolio-landing-page-matteo.webp",
+    "jiro-reference/candidates/interior-design-studio-website-oriel.webp",
+    "jiro-reference/candidates/neoclassical-master-locksmith-website-clavis.webp",
+    "jiro-reference/candidates/luxury-perfume-landing-page-eloria.webp",
+    "jiro-reference/candidates/creative-design-agency-landing-page-orvan.webp"
+  ],
+  "supplementary": []
+}
